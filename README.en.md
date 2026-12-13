@@ -1,10 +1,10 @@
 # How does xQc change a prompt?
 
-[Open in English](https://dlxeva.github.io/wishful-prompting-field-notes/#stories/unboxing?lang=en) · [Download the bilingual reader](https://github.com/dlxeva/wishful-prompting-field-notes/archive/refs/heads/main.zip) · [Read the essay in English](https://aizhiz.com/posts/xqc-vibe-coding-roblox/) · [Review 23 bilingual examples](data/observations.csv) · [中文](README.md)
+[Open in English](https://aizhiz.com/xqc-vibe-coding/) · [Download the bilingual reader](https://github.com/dlxeva/wishful-prompting-field-notes/archive/refs/heads/main.zip) · [Read the essay in English](https://aizhiz.com/posts/xqc-vibe-coding-game-design/) · [Review 23 bilingual examples](data/observations.csv) · [中文](README.md)
 
 xQc asks for vehicle blueprints, withdraws the request, then describes the view he wants from the driver's seat. Pause halfway through [00:53:14](https://www.youtube.com/watch?v=8xag9P9CjBQ&t=3194s). The proposal and its reversal are visible in the same message.
 
-Open `docs/index.html` after unzipping. Switch between English and Chinese in the header or player. Search either language and export results in the current language. English descriptions are paraphrases.
+[GitHub Pages mirror](https://dlxeva.github.io/wishful-prompting-field-notes/#stories/unboxing?lang=en) · Open `docs/index.html` after unzipping. Switch between English and Chinese in the header or player. Search either language and export results in the current language. English descriptions are paraphrases.
 
 The [English](data/index.en.csv) and [Chinese](data/index.csv) indexes cover 425 annotated segments from edited Roblox development videos. Four long cuts account for 419 segments. Two of eleven shorter edits contribute six additional segments. We used AI assistance to group automatic captions by intent and inspect selected frames. Sixteen segments can be linked to six distinct visible sent messages. The other records include commentary, spoken ideas and unconfirmed drafts. Eleven short excerpts distinguish on-screen text from caption text. Full transcripts and private chats are outside this release.
 

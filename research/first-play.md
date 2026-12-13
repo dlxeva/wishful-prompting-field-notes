@@ -1,6 +1,6 @@
 # xQc 后来更会给 AI 提需求了吗？
 
-2026-12-14 · [中文研究台](https://dlxeva.github.io/wishful-prompting-field-notes/#compare) · [全部 30 段复核记录](checks.csv) · [原索引](../data/index.csv)
+2026-12-14 · [中文研究台](https://aizhiz.com/zh/xqc-vibe-coding/#compare) · [全部 30 段复核记录](checks.csv) · [原索引](../data/index.csv)
 
 先把两段原片接起来看。第一期，xQc [让一群助手先做一栋房](https://www.youtube.com/watch?v=tYfRXRhD23I&t=6020s)。第三期换了个游戏，他说[先开车出去拿一只箱子](https://www.youtube.com/watch?v=8xag9P9CjBQ&t=2823s)。两次都缩小了要求。第二次给自己留了个能亲手试的动作。过了一会儿，他[夸车好开](https://www.youtube.com/watch?v=8xag9P9CjBQ&t=3580s)，又说[不知道怎么下车](https://www.youtube.com/watch?v=8xag9P9CjBQ&t=3610s)。
 
@@ -10,7 +10,7 @@
 
 第四期标作「验收」的片段有 16 段，第一期只有 2 段。如果把 16 和 2 写成八倍进步，会遇到两个问题。两期时长分别接近六小时和两小时。更要紧的是，第四期连[调助手通知音量](https://www.youtube.com/watch?v=jNshDparTv8&t=14422s)和[调完再听一次](https://www.youtube.com/watch?v=jNshDparTv8&t=14723s)都各占了一段。
 
-我们取出四期长剪辑中原先标为[「验收」的全部片段](https://dlxeva.github.io/wishful-prompting-field-notes/#index?a=%E9%AA%8C%E6%94%B6)，按这一次主要在检查什么再分一遍。前三列沿用原表，最后四列加起来等于「验收」。每个数都指意图片段数。
+我们取出四期长剪辑中原先标为[「验收」的全部片段](https://aizhiz.com/zh/xqc-vibe-coding/#index?a=%E9%AA%8C%E6%94%B6)，按这一次主要在检查什么再分一遍。前三列沿用原表，最后四列加起来等于「验收」。每个数都指意图片段数。
 
 | 剪辑 | 全部 | 许愿 | 验收 | 场内 | 视听 | 工具 | 环境 |
 |---|---|---|---|---|---|---|---|
@@ -40,7 +40,7 @@
 
 ## 同一条提示词里，谁想到了什么？
 
-以第三期的路为例。对照[研究台第 252 段](https://dlxeva.github.io/wishful-prompting-field-notes/#index?id=252)，建议把播放器先退回 24 秒。
+以第三期的路为例。对照[研究台第 252 段](https://aizhiz.com/zh/xqc-vibe-coding/#index?id=252)，建议把播放器先退回 24 秒。
 
 1. [00:25:28](https://www.youtube.com/watch?v=8xag9P9CjBQ&t=1528s) 入口要告诉人建议车速。[00:37:31](https://www.youtube.com/watch?v=8xag9P9CjBQ&t=2251s) xQc 已考虑移除拱门，把信息放到路边。[00:58:22](https://www.youtube.com/watch?v=8xag9P9CjBQ&t=3502s) 他想把最特别的景观留在深处。
 2. [01:05:29](https://www.youtube.com/watch?v=8xag9P9CjBQ&t=3929s) 观众说出遮挡的代价。看见远处的景色，人可能才想继续开。xQc 随后明确说这条反馈来自聊天室。

@@ -22,15 +22,16 @@ main{padding:28px 0 48px;min-height:62vh}.bar{margin:0 0 20px;gap:20px;flex-wrap
 @media(max-width:760px){.top{flex-wrap:wrap;gap:8px}.top .links{margin-left:auto}.tabs{justify-content:space-between;gap:8px}html:lang(en) .tabs button{font-size:13px}html:lang(en) .tabs em{display:none}.metric{flex-wrap:wrap}html:lang(en) .metric small{font-size:11px}html:lang(en) .hero{gap:18px}html:lang(en) .choice strong{font-size:14px}html:lang(en) .matrix b{font-size:11px}.case-title .art{flex-shrink:0}}
 @media(max-width:360px){html:lang(en) .tabs button{font-size:12px}}
 </style>
+<link rel="canonical" href="https://aizhiz.com/zh/xqc-vibe-coding/">
 <meta property="og:title" content="xQc 怎么向 AI 许愿？｜Vibe Coding 中文研究台">
 <meta property="og:description" content="一条消息里，xQc 先叫 AI 找图纸，又亲口推翻。查 425 个意图片段，沿六条线索回看他怎么改主意。">
 <meta property="og:image" content="https://dlxeva.github.io/wishful-prompting-field-notes/share.png">
-<meta property="og:url" content="https://dlxeva.github.io/wishful-prompting-field-notes/">
+<meta property="og:url" content="https://aizhiz.com/zh/xqc-vibe-coding/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image:alt" content="xQc 造车时先提出找图纸，接着撤回，最后留下驾驶时要看清四周的要求。">
 </head>
 <body>
-<header><div class="wrap"><div class="top"><div class="brand"><span class="icon">↗</span>人工智障研究所　/　观察笔记</div><div class="links"><a href="https://aizhiz.com/zh/posts/xqc-vibe-coding-roblox/" target="_blank" rel="noopener">读文章 ↗</a><a href="https://github.com/dlxeva/wishful-prompting-field-notes" target="_blank" rel="noopener">GitHub ↗</a><button id="language" lang="en">English</button></div></div>
+<header><div class="wrap"><div class="top"><div class="brand"><span class="icon">↗</span>人工智障研究所　/　观察笔记</div><div class="links"><a href="https://aizhiz.com/zh/posts/xqc-vibe-coding-game-design/" target="_blank" rel="noopener">读文章 ↗</a><a href="https://github.com/dlxeva/wishful-prompting-field-notes" target="_blank" rel="noopener">GitHub ↗</a><button id="language" lang="en">English</button></div></div>
 <div class="hero"><div><div class="eyebrow">ROBLOX　/　VIBE CODING　·　2026.12</div><h1>xQc 怎么向 AI 许愿？</h1><p>他想做什么，哪句话又收了回去，试玩以后还缺哪个条件？点时间码，回到原片。</p></div>
 <div class="metric"><div><b>425</b><small>意图片段</small></div><div><b>15</b><small>视频剪辑</small></div><div><b>13h 50m</b><small>四部长剪辑合计</small></div></div></div></div></header>
 <nav class="nav" aria-label="切换视图"><div class="wrap tabs"><button data-tab="stories">变化回放</button><button data-tab="compare">四期对照</button><button data-tab="index">片段库 <em>425</em></button><button data-tab="words">查原话</button><button data-tab="sources">来源与方法</button></div></nav>
@@ -83,7 +84,7 @@ for(const link of document.querySelectorAll('a[href*="aizhiz.com/zh/"]')){
  const original=link.href;
  staticCopy.push(()=>link.href=english?original.replace('/zh/','/'):original);
 }
-const $=id=>document.getElementById(id), repo='https://github.com/dlxeva/wishful-prompting-field-notes', published='https://dlxeva.github.io/wishful-prompting-field-notes/';
+const $=id=>document.getElementById(id), repo='https://github.com/dlxeva/wishful-prompting-field-notes', published=()=>english?'https://aizhiz.com/xqc-vibe-coding/':'https://aizhiz.com/zh/xqc-vibe-coding/';
 const fmt=t=>new Date(Math.max(0,t)*1000).toISOString().slice(11,19),sec=t=>t.split(':').reduce((a,x)=>60*a+Number(x),0);
 const esc=x=>String(x??'').replace(/[&<>"']/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[k]));
 const openLink=(u,s,c='')=>'<a class="'+c+'" href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(s)+'</a>';
@@ -106,7 +107,7 @@ function play(k,t,note='',origin=t){
  if(!vid.includes(k)||!Number.isInteger(t)||t<0||t>=D.youtube[k][1])return;
  current={k,t,note,origin};$('mtitle').textContent=k+'　'+fmt(t)+'　'+L(D.youtube[k][3]);$('external').href=url(k,t);$('mnote').textContent=note;$('screen').replaceChildren();
  if(location.protocol==='file:'){
-  $('screen').innerHTML='<p>'+L("本地版请直接到")+' '+openLink(url(k,t),'YouTube '+fmt(t)+' ↗')+' '+L("看这一刻。也可以打开")+' '+openLink(published+location.hash,L("在线研究台 ↗"))+' '+L("使用内嵌播放。")+'</p>'
+  $('screen').innerHTML='<p>'+L("本地版请直接到")+' '+openLink(url(k,t),'YouTube '+fmt(t)+' ↗')+' '+L("看这一刻。也可以打开")+' '+openLink(published()+location.hash,L("在线研究台 ↗"))+' '+L("使用内嵌播放。")+'</p>'
  }else{
   const frame=document.createElement('iframe');frame.title='YouTube · '+k+' '+fmt(t);frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';
   frame.src='https://www.youtube-nocookie.com/embed/'+D.youtube[k][0]+'?start='+t+'&autoplay=1&cc_load_policy=1&playsinline=1&hl='+(english?'en':'zh-CN')+'&rel=0';
@@ -123,7 +124,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
  if(d.k)play(d.k,+d.t,d.note);
  else if(d.tab)gotoPage(d.tab);
  else if(d.route)gotoPage(d.route,!d.route.startsWith('stories/'));
- else if(d.share)copyText(published+'#'+localized(d.share));
+ else if(d.share)copyText(published()+'#'+d.share);
  else if(d.action!==undefined){state.a=d.action;state.id='';refresh()}
  else if(d.matrix){gotoPage('index?'+queryString({ep:d.ep,[d.matrix]:d.val,only:d.matrix==='topic'?'1':''}))}
  else if(d.example){$('word').value=d.example;scan()}
@@ -243,6 +244,7 @@ function sources(){
 }
 function useLanguage(next){
  english=next;
+ document.querySelector('link[rel=canonical]').href=published();
  document.documentElement.lang=english?'en':'zh-CN';
  for(const update of staticCopy)update();
  for(const id of ['language','playerLang']){

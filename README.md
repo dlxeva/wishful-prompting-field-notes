@@ -1,14 +1,14 @@
 # xQc 怎么向 AI 许愿？
 
-**[打开中文研究台](https://dlxeva.github.io/wishful-prompting-field-notes/)** · **[English reader](https://dlxeva.github.io/wishful-prompting-field-notes/#stories/unboxing?lang=en)** · [下载双语离线包](https://github.com/dlxeva/wishful-prompting-field-notes/archive/refs/heads/main.zip) · [阅读观察文章](https://aizhiz.com/zh/posts/xqc-vibe-coding-roblox/) · [下载中文索引](https://raw.githubusercontent.com/dlxeva/wishful-prompting-field-notes/main/data/index.csv) · [English](README.en.md)
+**[打开中文研究台](https://aizhiz.com/zh/xqc-vibe-coding/)** · **[English reader](https://aizhiz.com/xqc-vibe-coding/)** · [下载双语离线包](https://github.com/dlxeva/wishful-prompting-field-notes/archive/refs/heads/main.zip) · [阅读观察文章](https://aizhiz.com/zh/posts/xqc-vibe-coding-game-design/) · [下载中文索引](https://raw.githubusercontent.com/dlxeva/wishful-prompting-field-notes/main/data/index.csv) · [English](README.en.md)
 
-右上角可切换中英文，保留当前片段和筛选。两种语言都能搜，CSV 按界面语言导出。[英文索引](data/index.en.csv)里的转述和观察均为研究者整理。离线包解压后双击 `docs/index.html`。
+[GitHub Pages 备用入口](https://dlxeva.github.io/wishful-prompting-field-notes/) · 右上角可切换中英文，保留当前片段和筛选。两种语言都能搜，CSV 按界面语言导出。[英文索引](data/index.en.csv)里的转述和观察均为研究者整理。离线包解压后双击 `docs/index.html`。
 
 xQc 用 AI 做 Roblox 游戏时，先让助手去找真车图纸。二十几秒后，他又把这个要求收了回去。他还想要什么？坐进车里，车身别太长，眼睛看得见四周。
 
 把画面停在 [00:53:14 的后半秒](https://www.youtube.com/watch?v=8xag9P9CjBQ&t=3194s)，能看见提议、撤回和视野要求全在同一条消息里。单抄最后一句，会丢掉他怎么改的主意。按字幕逐句统计，又会凭空多出几轮对话。
 
-[![xQc 造车时在同一条消息里收回图纸要求，保留驾驶视野](docs/share.png)](https://dlxeva.github.io/wishful-prompting-field-notes/#stories/car)
+[![xQc 造车时在同一条消息里收回图纸要求，保留驾驶视野](docs/share.png)](https://aizhiz.com/zh/xqc-vibe-coding/#stories/car)
 
 这份研究记录的是人在做东西时怎样发现自己的要求。它来自[我们对许愿式提示词的讨论](https://aizhiz.com/zh/posts/why-wishful-prompts-work/)。欢迎挑一段，拿原片反驳我们的读法。
 
@@ -20,10 +20,10 @@ xQc 用 AI 做 Roblox 游戏时，先让助手去找真车图纸。二十几秒�
 
 | 想查什么 | 直接看 |
 |---|---|
-| 他怎样改变主意？ | [开箱](https://dlxeva.github.io/wishful-prompting-field-notes/#stories/unboxing) · [造车](https://dlxeva.github.io/wishful-prompting-field-notes/#stories/car) · [森林](https://dlxeva.github.io/wishful-prompting-field-notes/#stories/forest) · [并行测试](https://dlxeva.github.io/wishful-prompting-field-notes/#stories/parallel) · [辨认等级](https://dlxeva.github.io/wishful-prompting-field-notes/#stories/rarity) · [玩法顺序](https://dlxeva.github.io/wishful-prompting-field-notes/#stories/scope) |
-| 哪期在搭城市，哪期开始试玩法？ | [四期对照](https://dlxeva.github.io/wishful-prompting-field-notes/#compare)，点数字查看对应片段。 |
-| 哪些话真的发出去了？ | [六条可读的已发消息](https://dlxeva.github.io/wishful-prompting-field-notes/#index?e=send) · [同一条消息的五个意思](https://dlxeva.github.io/wishful-prompting-field-notes/#index?grp=G3-M003194) · [口述有删减或没发](https://dlxeva.github.io/wishful-prompting-field-notes/#index?e=other) |
-| 怎么听原话？ | [英文短摘](https://dlxeva.github.io/wishful-prompting-field-notes/#index?e=quote) · [英文查词](https://dlxeva.github.io/wishful-prompting-field-notes/#words) · [自己载入字幕](https://dlxeva.github.io/wishful-prompting-field-notes/#words/local) · [YouTube 和 Twitch 来源](https://dlxeva.github.io/wishful-prompting-field-notes/#sources) |
+| 他怎样改变主意？ | [开箱](https://aizhiz.com/zh/xqc-vibe-coding/#stories/unboxing) · [造车](https://aizhiz.com/zh/xqc-vibe-coding/#stories/car) · [森林](https://aizhiz.com/zh/xqc-vibe-coding/#stories/forest) · [并行测试](https://aizhiz.com/zh/xqc-vibe-coding/#stories/parallel) · [辨认等级](https://aizhiz.com/zh/xqc-vibe-coding/#stories/rarity) · [玩法顺序](https://aizhiz.com/zh/xqc-vibe-coding/#stories/scope) |
+| 哪期在搭城市，哪期开始试玩法？ | [四期对照](https://aizhiz.com/zh/xqc-vibe-coding/#compare)，点数字查看对应片段。 |
+| 哪些话真的发出去了？ | [六条可读的已发消息](https://aizhiz.com/zh/xqc-vibe-coding/#index?e=send) · [同一条消息的五个意思](https://aizhiz.com/zh/xqc-vibe-coding/#index?grp=G3-M003194) · [口述有删减或没发](https://aizhiz.com/zh/xqc-vibe-coding/#index?e=other) |
+| 怎么听原话？ | [英文短摘](https://aizhiz.com/zh/xqc-vibe-coding/#index?e=quote) · [英文查词](https://aizhiz.com/zh/xqc-vibe-coding/#words) · [自己载入字幕](https://aizhiz.com/zh/xqc-vibe-coding/#words/local) · [YouTube 和 Twitch 来源](https://aizhiz.com/zh/xqc-vibe-coding/#sources) |
 | 想自己做一次对照 | [两个周五的试题](docs/two-fridays.md) · [开箱的反证线索](EARLIER-EVIDENCE.md) |
 
 ## 用这些数据时，请分清三个数
