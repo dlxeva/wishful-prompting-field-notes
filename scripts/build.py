@@ -55,7 +55,25 @@ def build():
         assert buckets==sorted(set(buckets))
         for x in buckets:
             assert 0<=x and x%1000*30 < clips[keys[x//1000]][1]
-    data = dict(**sources, headers=headers,rows=rows, stories=journeys,idx=locations)
+    with (DATA / 'index.en.csv').open(encoding='utf-8-sig', newline='') as inp:
+        en_headers, *en_rows = list(csv.reader(inp))
+    en_stories = read_json('journeys.en.json')
+    labels = read_json('labels.en.json')
+    assert len(en_rows) == len(rows) and len(en_headers) == len(headers)
+    for zh, en in zip(rows, en_rows):
+        assert len(en) == len(zh) and en[5] and en[6]
+        assert not re.search(r'[一-鿿]', ''.join(en)), zh[19]
+        for i in (0,1,2,3,8,9,11,13,16,17,18,19):
+            assert zh[i] == en[i], (zh[19], i)
+        for i in (4,7,12,14,15):
+            assert en[i] == '|'.join(labels[x] for x in zh[i].split('|') if x)
+        assert bool(en[10]) == bool(zh[10])
+        assert re.findall(r'\d+:\d+:\d+',zh[6]) == re.findall(r'\d+:\d+:\d+',en[6])
+    def steps(items):
+        return [(j['key'], [(s['id'],s['sec']) for s in j['steps']]) for j in items]
+    assert steps(journeys) == steps(en_stories)
+    assert not re.search(r'[一-鿿]', json.dumps(en_stories,ensure_ascii=False))
+    data = dict(**sources, en=dict(rows=en_rows, headers=en_headers, stories=en_stories, labels=labels), headers=headers,rows=rows, stories=journeys,idx=locations)
     template=(ROOT/'web'/'reader.html').read_text(encoding='utf-8')
     assert template.count('/*DATA*/')==1
     html=template.replace('/*DATA*/',json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c'))

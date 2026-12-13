@@ -1,0 +1,266 @@
+[
+  {
+    "key": "unboxing",
+    "title": "Will anyone be there for the reveal?",
+    "kind": "Timing",
+    "intro": "He wanted players to open crates themselves. During the countdown, though, they could drive away.",
+    "steps": [
+      {
+        "id": 202,
+        "sec": 520,
+        "label": "Bring it home",
+        "note": "Automatic opening gives way to unpacking, then to small robots that take time to do the job."
+      },
+      {
+        "id": 282,
+        "sec": 882,
+        "label": "Design the reveal",
+        "note": "The player approaches and opens a rare crate. The camera dives inside and a robot looks back."
+      },
+      {
+        "id": 322,
+        "sec": 6353,
+        "label": "Watch the demo",
+        "note": "He praises its cinematic feel."
+      },
+      {
+        "id": 330,
+        "sec": 7676,
+        "label": "Change the angle",
+        "note": "The lid obscures the robot in one test. He wants the scene oriented toward the player."
+      },
+      {
+        "id": 412,
+        "sec": 18872,
+        "label": "Who opened it?",
+        "note": "The game finishes without him. At 05:14:56 he asks to save the last action until the player returns."
+      },
+      {
+        "id": 412,
+        "sec": 18969,
+        "label": "Wait at Ready",
+        "note": "The sent request is visible. The assistant proposes waiting at Ready for the owner."
+      }
+    ],
+    "lesson": "Leave after delivery. Return after the timer expires and try to trigger the animation yourself.",
+    "caveat": "He says he was on an old build. The proposed fix was not retested on camera."
+  },
+  {
+    "key": "car",
+    "title": "What survives when the blueprints go?",
+    "kind": "Changing plans",
+    "intro": "In one message he drops the modeling recipe and describes what the driver needs to see.",
+    "steps": [
+      {
+        "id": 237,
+        "sec": 3126,
+        "label": "Plan the workflow",
+        "note": "Find real blueprints, sort and analyze them, model the parts and apply materials and paint."
+      },
+      {
+        "id": 238,
+        "sec": 3154,
+        "label": "Drop the plans",
+        "note": "He immediately allows existing or new models, as long as they look small and appealing."
+      },
+      {
+        "id": 239,
+        "sec": 3167,
+        "label": "Take the wheel",
+        "note": "Think of an airport cart. Keep it short so the driver can look around."
+      },
+      {
+        "id": 239,
+        "sec": 3194,
+        "label": "Read the message",
+        "note": "Pause in the second half of this second. Five ideas, including the proposal, reversal and visibility, share one sent bubble."
+      },
+      {
+        "id": 245,
+        "sec": 3591,
+        "label": "Try driving",
+        "note": "He likes how it drives. Soon he says he cannot work out how to get out."
+      }
+    ],
+    "lesson": "Cross out the retracted method in the sent message. Try a turn and find your way from the driving view.",
+    "caveat": "The two segments begin about 28 seconds apart. No evidence of execution between them or that he drove the same vehicle."
+  },
+  {
+    "key": "forest",
+    "title": "Hide the sky but keep the road visible?",
+    "kind": "Sight lines",
+    "intro": "He wants the woods to grow scarier. Walking through them reveals two kinds of darkness.",
+    "steps": [
+      {
+        "id": 139,
+        "sec": 8352,
+        "label": "Deeper and darker",
+        "note": "Grass and low bushes give way to trees that blot out the sky in fog and darkness."
+      },
+      {
+        "id": 152,
+        "sec": 9616,
+        "label": "Walk underneath",
+        "note": "Block the sun, but start the leaves high enough to walk beneath them."
+      },
+      {
+        "id": 158,
+        "sec": 10365,
+        "label": "Crowded in",
+        "note": "He asks for checks on foot and by car. Low leaves feel confining. Raise the canopy or thin the trees."
+      },
+      {
+        "id": 173,
+        "sec": 11429,
+        "label": "Keep the night",
+        "note": "He likes the dark deep forest at night. Headlights or torches might help."
+      },
+      {
+        "id": 189,
+        "sec": 14518,
+        "label": "Still unfinished",
+        "note": "Near the end he still thinks the canopy misses the point, adding that work continues."
+      }
+    ],
+    "lesson": "Look up to check sky cover, then face forward and walk around a bend to see whether leaves hide the path.",
+    "caveat": "Locations, light and builds may differ. The final canopy is unknown."
+  },
+  {
+    "key": "parallel",
+    "title": "How many games can one computer run?",
+    "kind": "Parallel work",
+    "intro": "He encourages agents to work together while deciding how many test windows the machine can handle.",
+    "steps": [
+      {
+        "id": 277,
+        "sec": 735,
+        "label": "Split the work",
+        "note": "Dictate the problems in one go. Teams should fix them separately before he checks back."
+      },
+      {
+        "id": 284,
+        "sec": 1093,
+        "label": "Close a few",
+        "note": "Too many games are running. He accepts a slowdown to close some."
+      },
+      {
+        "id": 284,
+        "sec": 1216,
+        "label": "A queue forms",
+        "note": "When tests queue up, he allows two or three more instances."
+      },
+      {
+        "id": 288,
+        "sec": 1901,
+        "label": "Set a cap",
+        "note": "After a reported crash he caps concurrent games at four."
+      },
+      {
+        "id": 289,
+        "sec": 1968,
+        "label": "Hold that thought",
+        "note": "He starts asking for more parallel work, stops and explicitly says he will not send it."
+      },
+      {
+        "id": 290,
+        "sec": 2023,
+        "label": "Check the queue",
+        "note": "The assistant reports reopening one main and three test windows. The monitoring and gradual launch request is still queued."
+      }
+    ],
+    "lesson": "Separate agent count from simultaneous local tests. Start one test and inspect load before adding more.",
+    "caveat": "Four was his chosen cap. Crash cause and automatic load adjustment remain unverified."
+  },
+  {
+    "key": "rarity",
+    "title": "Does orange mean rare or just canyon?",
+    "kind": "Recognition",
+    "intro": "A crate should reveal both its region and its rarity to a driver passing by.",
+    "steps": [
+      {
+        "id": 259,
+        "sec": 4397,
+        "label": "Signal rarity",
+        "note": "After regional designs he proposes colors, glow, rays and spinning decorations for tiers."
+      },
+      {
+        "id": 297,
+        "sec": 3107,
+        "label": "Across regions",
+        "note": "A rare crate should be unmistakable from afar anywhere, enough to make players call friends over."
+      },
+      {
+        "id": 307,
+        "sec": 4370,
+        "label": "Inspect the lock",
+        "note": "Some existing icons sit crooked. He wants consistent placement."
+      },
+      {
+        "id": 413,
+        "sec": 18933,
+        "label": "Why orange?",
+        "note": "While driving, he wonders whether orange signals a higher tier or the surrounding region."
+      },
+      {
+        "id": 414,
+        "sec": 19899,
+        "label": "Face traffic",
+        "note": "He asks for a gem marker on the front, facing approaching drivers without rotation."
+      },
+      {
+        "id": 413,
+        "sec": 19959,
+        "label": "A later recognition",
+        "note": "He does spot a rare item later. One moment of doubt cannot establish universal confusion."
+      }
+    ],
+    "lesson": "Place the same tier in snow and a canyon. Ask someone unfamiliar with the design to drive by, name the tier and explain why.",
+    "caveat": "He mentions an older build. The orange detail is ambiguous and the gem request may be in the wrong chat. No confirmed failure or fix in the new build."
+  },
+  {
+    "key": "scope",
+    "title": "Build a city or drive out for one crate?",
+    "kind": "Priorities",
+    "intro": "Across different games he revisits how much to build before judging play.",
+    "steps": [
+      {
+        "id": 40,
+        "sec": 3009,
+        "label": "Map only",
+        "note": "Chat mentions basic mechanics. He insists on the map first."
+      },
+      {
+        "id": 70,
+        "sec": 5530,
+        "label": "Lost downtown",
+        "note": "Too big, colorful and crowded. Navigation and driving are difficult."
+      },
+      {
+        "id": 71,
+        "sec": 5571,
+        "label": "Work in pieces",
+        "note": "He considers starting over one area at a time."
+      },
+      {
+        "id": 188,
+        "sec": 14008,
+        "label": "Scope creeps back",
+        "note": "With the garden and forest he admits he wants to pursue every possibility."
+      },
+      {
+        "id": 232,
+        "sec": 2824,
+        "label": "Try one crate",
+        "note": "He says mechanics fell behind in the previous game. Try driving out and collecting one crate first."
+      },
+      {
+        "id": 234,
+        "sec": 2903,
+        "label": "Expand again",
+        "note": "He suggests spawning test crates in the first few regions, then immediately switches to the whole map."
+      }
+    ],
+    "lesson": "Write down three actions to try first, such as drive, collect and return. Run through them before expanding the map.",
+    "caveat": "Games and edits differ. He still expands scope. No reliable timing advantage or steady learning curve follows."
+  }
+]
