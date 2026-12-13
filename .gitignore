@@ -1,0 +1,12 @@
+/private/
+__pycache__/
+.DS_Store
+*.pyc
+*.vtt
+*.srt
+*.json3
+*.mp4
+*.mov
+*.m4a
+*.webm
+.env*

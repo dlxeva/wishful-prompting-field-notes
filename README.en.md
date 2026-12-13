@@ -1,0 +1,11 @@
+# How does xQc change a prompt?
+
+[Open the Chinese reader](https://dlxeva.github.io/wishful-prompting-field-notes/) · [Read the essay in English](https://aizhiz.com/posts/xqc-vibe-coding-roblox/) · [Review 23 bilingual examples](data/observations.csv) · [中文](README.md)
+
+xQc asks for vehicle blueprints, withdraws the request, then describes the view he wants from the driver's seat. Pause halfway through [00:53:14](https://www.youtube.com/watch?v=8xag9P9CjBQ&t=3194s). The proposal and its reversal are visible in the same message.
+
+The Chinese [working index](data/index.csv) contains 425 annotated segments from edited Roblox development videos. Four long cuts account for 419 segments. Two of eleven shorter edits contribute six additional segments. We used AI assistance to group automatic captions by intent and inspect selected frames. Sixteen segments can be linked to six distinct visible sent messages. The other records include commentary, spoken ideas and unconfirmed drafts. Eleven short excerpts distinguish on-screen text from caption text. Full transcripts and private chats are outside this release.
+
+For a small reproducible check, read the [codebook](CODEBOOK.md), review the video links, then run `python3 scripts/check_pilot.py`. The script checks the 23-row manifest. It cannot verify the footage. Use [these earlier clues](EARLIER-EVIDENCE.md) to challenge the interpretation of the crate scene, or try [a paired exercise](docs/two-fridays.md) on an unrelated task. The source selection cannot establish skill gains or prompting success rates.
+
+The self-contained reader in `docs/index.html` is built with `python3 scripts/build.py`. It includes a time-bucket word index and optional local subtitle matching. Captions you supply stay in your browser. Verify your own subtitle files against the corresponding edit before drawing conclusions. Please contribute timestamps and paraphrases through [the review template](.github/ISSUE_TEMPLATE/evidence.md).
