@@ -1,0 +1,25 @@
+name: Verify public reader
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check the index, build, and local caption matcher
+        run: |
+          python3 scripts/build.py --check
+          python3 scripts/check_pilot.py
+          python3 scripts/test_match_captions.py
+      - name: Compare public GitHub Pages files with this revision
+        run: |
+          url="https://dlxeva.github.io/wishful-prompting-field-notes"
+          curl -fsSL --max-time 20 --retry 2 "$url/" -o "$RUNNER_TEMP/reader.html"
+          curl -fsSL --max-time 20 --retry 2 "$url/share.png" -o "$RUNNER_TEMP/share.png"
+          cmp docs/index.html "$RUNNER_TEMP/reader.html"
+          cmp docs/share.png "$RUNNER_TEMP/share.png"
+          sha256sum "$RUNNER_TEMP/reader.html" "$RUNNER_TEMP/share.png"

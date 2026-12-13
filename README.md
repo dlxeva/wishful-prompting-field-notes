@@ -1,6 +1,8 @@
 # xQc 怎么向 AI 许愿？
 
-**[打开中文研究台](https://dlxeva.github.io/wishful-prompting-field-notes/)** · [阅读观察文章](https://aizhiz.com/zh/posts/xqc-vibe-coding-roblox/) · [下载中文索引](https://raw.githubusercontent.com/dlxeva/wishful-prompting-field-notes/main/data/index.csv) · [English](README.en.md)
+**[打开中文研究台](https://dlxeva.github.io/wishful-prompting-field-notes/)** · **[下载单文件版](https://github.com/dlxeva/wishful-prompting-field-notes/releases/latest/download/xqc-reader.html)** · [阅读观察文章](https://aizhiz.com/zh/posts/xqc-vibe-coding-roblox/) · [下载中文索引](https://raw.githubusercontent.com/dlxeva/wishful-prompting-field-notes/main/data/index.csv) · [English](README.en.md)
+
+在线版打不开时，下载单文件版，用浏览器打开即可。也可在 GitHub 右上角选 Code → Download ZIP，解压后双击 `docs/index.html`。
 
 xQc 用 AI 做 Roblox 游戏时，先让助手去找真车图纸。二十几秒后，他又把这个要求收了回去。他还想要什么？坐进车里，车身别太长，眼睛看得见四周。
 
