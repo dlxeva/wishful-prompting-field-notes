@@ -12,6 +12,10 @@ xQc 用 AI 做 Roblox 游戏时，先让助手去找真车图纸。二十几秒�
 
 这份研究记录的是人在做东西时怎样发现自己的要求。它来自[我们对许愿式提示词的讨论](https://aizhiz.com/zh/posts/why-wishful-prompts-work/)。欢迎挑一段，拿原片反驳我们的读法。
 
+## 他后来更会给 AI 提需求了吗？
+
+第一期让一群助手先做一栋房，第三期要先开车出去取一只箱子。两次都在缩小范围。到了试车时，他发现自己不知道怎么下车。[读四期对照和反例](research/first-play.md) · [复查 30 段「验收」到底在查什么](research/checks.csv)
+
 ## 可以从哪里开始
 
 | 想查什么 | 直接看 |
@@ -53,6 +57,7 @@ Python 3.9 或更新版本，无需额外依赖。在仓库根目录运行以下
 python3 scripts/build.py
 python3 scripts/build.py --check
 python3 scripts/check_pilot.py
+python3 scripts/review_checks.py --check
 python3 scripts/test_match_captions.py
 python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 ```
