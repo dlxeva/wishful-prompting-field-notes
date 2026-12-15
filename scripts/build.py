@@ -77,6 +77,9 @@ def build():
     template=(ROOT/'web'/'reader.html').read_text(encoding='utf-8')
     assert template.count('/*DATA*/')==1
     html=template.replace('/*DATA*/',json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c'))
+    from call_reader import render
+    assert html.count('<main class="wrap"') == 1
+    html=html.replace('<main class="wrap"',render()+'<main class="wrap"')
     path=ROOT/'docs'/'index.html'
     if '--check' in sys.argv:
         assert html == path.read_text(encoding='utf-8'), 'Rebuild docs/index.html'

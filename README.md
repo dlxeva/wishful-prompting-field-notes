@@ -1,5 +1,7 @@
 # xQc 怎么向 AI 许愿？
 
+[12 月 15 日新增对照](https://aizhiz.com/zh/xqc-vibe-coding/#qcCall) · 7 份字幕，15 个观察点。 [JSON](data/call.json)
+
 **[打开中文研究台](https://aizhiz.com/zh/xqc-vibe-coding/)** · **[English reader](https://aizhiz.com/xqc-vibe-coding/)** · [下载双语离线包](https://github.com/dlxeva/wishful-prompting-field-notes/archive/refs/heads/main.zip) · [阅读观察文章](https://aizhiz.com/zh/posts/xqc-vibe-coding-game-design/) · [下载中文索引](https://raw.githubusercontent.com/dlxeva/wishful-prompting-field-notes/main/data/index.csv) · [English](README.en.md)
 
 [GitHub Pages 备用入口](https://dlxeva.github.io/wishful-prompting-field-notes/) · 右上角可切换中英文，保留当前片段和筛选。两种语言都能搜，CSV 按界面语言导出。[英文索引](data/index.en.csv)里的转述和观察均为研究者整理。离线包解压后双击 `docs/index.html`。
@@ -69,3 +71,5 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 [提交一个时间码或反例](https://github.com/dlxeva/wishful-prompting-field-notes/issues/new?template=evidence.md)。请写清视频链接、播放器时间、片段编号、观察依据和不同解读。只提交公开链接和自己的描述。请勿上传第三方整段字幕、视频、私聊或本地处理结果。
 
 这是独立观察项目，与 xQc 及平台没有隶属关系。仓库不包含完整直播逐字稿，也未取得私人会话记录。第三方原始内容的权利仍归原权利人。
+
+复核重叠片段时，将这 7 条视频和 G4 的英文自动字幕按 `视频ID.en-orig.json3` 命名，运行 `python3 scripts/call_captions.py 字幕目录`。输出为命中的连续八词窗口数和总窗口数，不能当作重复时长。逐字稿保存在本地 `private/call/`。

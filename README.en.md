@@ -1,5 +1,7 @@
 # How does xQc change a prompt?
 
+[Dec 15 follow-up](https://aizhiz.com/xqc-vibe-coding/#qcCall) · 7 caption tracks, 15 observations. [JSON](data/call.json)
+
 [Open in English](https://aizhiz.com/xqc-vibe-coding/) · [Download the bilingual reader](https://github.com/dlxeva/wishful-prompting-field-notes/archive/refs/heads/main.zip) · [Read the essay in English](https://aizhiz.com/posts/xqc-vibe-coding-game-design/) · [Review 23 bilingual examples](data/observations.csv) · [中文](README.md)
 
 xQc asks for vehicle blueprints, withdraws the request, then describes the view he wants from the driver's seat. Pause halfway through [00:53:14](https://www.youtube.com/watch?v=8xag9P9CjBQ&t=3194s). The proposal and its reversal are visible in the same message.
@@ -11,3 +13,5 @@ The [English](data/index.en.csv) and [Chinese](data/index.csv) indexes cover 425
 For a small reproducible check, read the [codebook](CODEBOOK.md), review the video links, then run `python3 scripts/check_pilot.py`. The script checks the 23-row manifest. It cannot verify the footage. Use [these earlier clues](EARLIER-EVIDENCE.md) to challenge the interpretation of the crate scene, or try [a paired exercise](docs/two-fridays.md) on an unrelated task. The source selection cannot establish skill gains or prompting success rates.
 
 The self-contained reader in `docs/index.html` is built with `python3 scripts/build.py`. It includes a time-bucket word index and optional local subtitle matching. Captions you supply stay in your browser. Verify your own subtitle files against the corresponding edit before drawing conclusions. Please contribute timestamps and paraphrases through [the review template](.github/ISSUE_TEMPLATE/evidence.md).
+
+Run `python3 scripts/call_captions.py DIRECTORY` with the seven tracks plus G4 named `VIDEO_ID.en-orig.json3`. Counts are matching eight-word windows over total windows, not duration. Local transcripts stay in `private/call/`.

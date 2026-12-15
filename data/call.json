@@ -1,0 +1,228 @@
+{
+  "videos": [
+    {
+      "id": "9Ua34HrWjXc",
+      "title": "xQc Vibe Coded 9 GAMES in Unreal Engine 5... ft. Lauren Tan & Thariq",
+      "cues": 9933,
+      "overlap": ""
+    },
+    {
+      "id": "70QWf607Aig",
+      "title": "OpenAI Should NOT Have Given xQc This Many Tokens",
+      "cues": 1056,
+      "overlap": "G5"
+    },
+    {
+      "id": "vel3iLiGhyc",
+      "title": "xQc asks Grok & ChatGPT Employees if their Jobs are in DANGER because of AI",
+      "cues": 546,
+      "overlap": "G5"
+    },
+    {
+      "id": "C3nuKQN_JUE",
+      "title": "xQc ASSEMBLES the AVENGERS of AI Just to Teach Him How to PROMPT",
+      "cues": 1872,
+      "overlap": "G5"
+    },
+    {
+      "id": "zee-bwv6Lh4",
+      "title": "xQc Tries to Vibe Code a Horror Game in Unreal Engine 5 and Slowly Loses His Mind",
+      "cues": 1269,
+      "overlap": "G5"
+    },
+    {
+      "id": "sK_0avt6bOQ",
+      "title": "xQc Rage prompts his First Unreal Engine 5 Game!",
+      "cues": 1266,
+      "overlap": "G5"
+    },
+    {
+      "id": "8H6lWUq6MPY",
+      "title": "xQc’s Vibe Coded Roblox Game Is Ready for Release...",
+      "cues": 1560,
+      "overlap": "G4"
+    }
+  ],
+  "observations": [
+    {
+      "video": "jNshDparTv8",
+      "second": 5185,
+      "phase": [
+        "通话前",
+        "Before"
+      ],
+      "text": [
+        "他早就要过面板。做 Roblox 时，他想在管理面板里给自己加钱，跳过攒钱的过程。",
+        "He already wanted controls. In Roblox he asked for an admin panel to grant himself money and skip the grind."
+      ]
+    },
+    {
+      "video": "9Ua34HrWjXc",
+      "second": 154,
+      "phase": [
+        "通话前",
+        "Before"
+      ],
+      "text": [
+        "他一开场就要求多个智能体并行干活。后来再说 swarm，不能算这通电话教会他的。",
+        "He calls for multiple agents to work in parallel within minutes. Later calls to “swarm” predate the advice."
+      ]
+    },
+    {
+      "video": "9Ua34HrWjXc",
+      "second": 6970,
+      "phase": [
+        "通话前",
+        "Before"
+      ],
+      "text": [
+        "校园恐怖游戏里，他要玩家听见罐子被踢响，从侧面看以为是怪物，走近才发现是同学。他早就能讲清想让玩家误会什么。",
+        "In a campus horror scene, a kicked can and a silhouette should make a classmate look like a monster. He already knows how to describe a player’s mistaken first impression."
+      ]
+    },
+    {
+      "video": "9Ua34HrWjXc",
+      "second": 8758,
+      "phase": [
+        "通话中",
+        "On the call"
+      ],
+      "text": [
+        "Lauren Tan 自我介绍。用这句定位她在剪辑中明确出声的时间。此前 xQc 已在读她的消息。",
+        "Lauren Tan introduces herself. This marks her audible introduction in the edit. xQc had already mentioned her messages."
+      ]
+    },
+    {
+      "video": "9Ua34HrWjXc",
+      "second": 10809,
+      "phase": [
+        "通话中",
+        "On the call"
+      ],
+      "text": [
+        "聊到专业术语能帮人控制画面时，xQc 想做个翻译器，把自己的大白话换成模型熟悉的词。这里能确认的是想法。",
+        "A discussion of precise graphics terms prompts xQc to imagine a translator for his everyday descriptions. This is a proposal."
+      ]
+    },
+    {
+      "video": "9Ua34HrWjXc",
+      "second": 11668,
+      "phase": [
+        "通话中",
+        "On the call"
+      ],
+      "text": [
+        "一段爬坡车口述之后，通话里有人建议等模型重写，再确认它有没有理解对。还看不出他后来是否一直这样做。",
+        "After a hill-climb pitch, a guest suggests reviewing the model’s rewrite before proceeding. Continued use remains unclear."
+      ]
+    },
+    {
+      "video": "9Ua34HrWjXc",
+      "second": 12853,
+      "phase": [
+        "通话中",
+        "On the call"
+      ],
+      "text": [
+        "有人建议让 AI 在游戏里做调试菜单，边玩边改重力，多试几次才知道哪种手感好。xQc 说自己之前也想过做个像 DJ 台一样的东西。",
+        "A guest suggests changing gravity during play to try more variations. xQc says he had already imagined a DJ-style console."
+      ]
+    },
+    {
+      "video": "9Ua34HrWjXc",
+      "second": 12902,
+      "phase": [
+        "通话中",
+        "On the call"
+      ],
+      "text": [
+        "他把建议复述成一个操作，按 F5 打开菜单，改游戏里的常量。此时还没说要调哪一项。",
+        "He restates the suggestion as an action. Press F5 to open a menu and change constants. He has yet to name a parameter."
+      ]
+    },
+    {
+      "video": "9Ua34HrWjXc",
+      "second": 13362,
+      "phase": [
+        "通话中",
+        "On the call"
+      ],
+      "text": [
+        "有人建议把反复纠正的内容存成技能。他理解成给自己编一本词典。后面能听到他再提词典，没确认保存或调用。",
+        "A guest suggests saving recurring corrections as skills. He calls it a personal dictionary. Later mentions do not establish that he saved or ran one."
+      ]
+    },
+    {
+      "video": "9Ua34HrWjXc",
+      "second": 13444,
+      "phase": [
+        "通话中",
+        "On the call"
+      ],
+      "text": [
+        "互相道谢、告别。此后的片段按长版剪辑顺序归为通话后。",
+        "The guests and host say goodbye. Later entries follow the order of this edit."
+      ]
+    },
+    {
+      "video": "9Ua34HrWjXc",
+      "second": 13718,
+      "phase": [
+        "通话后",
+        "After"
+      ],
+      "text": [
+        "他说自己会边玩边讲、录下过程，让 AI 一起处理。紧接着他抱怨车头快翘到危险角度时，游戏反倒不让它再翘了。",
+        "He proposes recording a playthrough with live commentary. The car stops tipping just when the wheelie should feel risky."
+      ]
+    },
+    {
+      "video": "9Ua34HrWjXc",
+      "second": 13808,
+      "phase": [
+        "通话后",
+        "After"
+      ],
+      "text": [
+        "说完刹车和晃动，他停下来想了想，要求在游戏里加面板，让自己调悬挂和加速度。手感好不好，他想亲手试。",
+        "After discussing braking and wobble, he pauses and asks for an in-game panel to tune suspension and acceleration himself."
+      ]
+    },
+    {
+      "video": "9Ua34HrWjXc",
+      "second": 18741,
+      "phase": [
+        "通话后",
+        "After"
+      ],
+      "text": [
+        "他想用滑杆切换五套画风，每套都能进去玩。这里要比较的是同一款游戏换了画风，玩起来有什么区别。",
+        "He wants a slider to switch among five playable art styles so he can compare them in the same game."
+      ]
+    },
+    {
+      "video": "9Ua34HrWjXc",
+      "second": 23910,
+      "phase": [
+        "通话后",
+        "After"
+      ],
+      "text": [
+        "为了试旋风技能，他先问能否跑完整局去商店购买，接着要求面板能直接给技能、生成会主动进攻的敌人。连测试场景也能自己设了。",
+        "To test Whirlwind, he first asks to play through to the shop. Then he asks for controls to grant abilities and spawn hostile enemies, putting the test setup in his hands."
+      ]
+    },
+    {
+      "video": "9Ua34HrWjXc",
+      "second": 29644,
+      "phase": [
+        "通话后",
+        "After"
+      ],
+      "text": [
+        "临近结束，他又把词典、咒语和不同 AI 的分工放在一起谈。这能证明他记住了这个比喻。",
+        "Near the end, he brings up dictionaries and spells alongside specialist AI tools. The metaphor stuck."
+      ]
+    }
+  ]
+}
