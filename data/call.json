@@ -52,7 +52,7 @@
         "Before"
       ],
       "text": [
-        "他早就要过面板。做 Roblox 时，他想在管理面板里给自己加钱，跳过攒钱的过程。",
+        "做 Roblox 游戏时，xQc 就想给自己加钱。他让 AI 在管理面板里加上这个功能。",
         "He already wanted controls. In Roblox he asked for an admin panel to grant himself money and skip the grind."
       ]
     },
@@ -64,8 +64,8 @@
         "Before"
       ],
       "text": [
-        "他一开场就要求多个智能体并行干活。后来再说 swarm，不能算这通电话教会他的。",
-        "He calls for multiple agents to work in parallel within minutes. Later calls to “swarm” predate the advice."
+        "开场不到三分钟，他就要求多个 AI 智能体一起干活。后来他反复说的 swarm，通话前就用过。",
+        "He already asks several agents to work in parallel here, well before the call."
       ]
     },
     {
@@ -76,7 +76,7 @@
         "Before"
       ],
       "text": [
-        "校园恐怖游戏里，他要玩家听见罐子被踢响，从侧面看以为是怪物，走近才发现是同学。他早就能讲清想让玩家误会什么。",
+        "他对恐怖游戏里的一个细节想得很清楚。玩家听见铁罐被踢响，瞥见一个黑影，以为怪物来了。等对方走近，才发现是来聊明天考试的同学。",
         "In a campus horror scene, a kicked can and a silhouette should make a classmate look like a monster. He already knows how to describe a player’s mistaken first impression."
       ]
     },
@@ -88,7 +88,7 @@
         "On the call"
       ],
       "text": [
-        "Lauren Tan 自我介绍。用这句定位她在剪辑中明确出声的时间。此前 xQc 已在读她的消息。",
+        "土豆姐（Lauren Tan）在这里做了自我介绍。此前 xQc 已经提过她的名字。",
         "Lauren Tan introduces herself. This marks her audible introduction in the edit. xQc had already mentioned her messages."
       ]
     },
@@ -100,7 +100,7 @@
         "On the call"
       ],
       "text": [
-        "聊到专业术语能帮人控制画面时，xQc 想做个翻译器，把自己的大白话换成模型熟悉的词。这里能确认的是想法。",
+        "嘉宾举了“全局光照”的例子。xQc 随即想到，能不能做个翻译器，把他平时的大白话换成专业术语？",
         "A discussion of precise graphics terms prompts xQc to imagine a translator for his everyday descriptions. This is a proposal."
       ]
     },
@@ -112,7 +112,7 @@
         "On the call"
       ],
       "text": [
-        "一段爬坡车口述之后，通话里有人建议等模型重写，再确认它有没有理解对。还看不出他后来是否一直这样做。",
+        "xQc 一口气说完爬坡游戏的要求。嘉宾建议先让 AI 改写一遍，再看看它有没有听懂。",
         "After a hill-climb pitch, a guest suggests reviewing the model’s rewrite before proceeding. Continued use remains unclear."
       ]
     },
@@ -124,7 +124,7 @@
         "On the call"
       ],
       "text": [
-        "有人建议让 AI 在游戏里做调试菜单，边玩边改重力，多试几次才知道哪种手感好。xQc 说自己之前也想过做个像 DJ 台一样的东西。",
+        "嘉宾建议在游戏里加个调试菜单，边玩边调重力。xQc 说，他也想过做个像 DJ 调音台那样的界面，拧拧旋钮就能改参数。",
         "A guest suggests changing gravity during play to try more variations. xQc says he had already imagined a DJ-style console."
       ]
     },
@@ -136,7 +136,7 @@
         "On the call"
       ],
       "text": [
-        "他把建议复述成一个操作，按 F5 打开菜单，改游戏里的常量。此时还没说要调哪一项。",
+        "xQc 当场复述了一遍。他想按 F5 打开调试菜单，自己改游戏参数。",
         "He restates the suggestion as an action. Press F5 to open a menu and change constants. He has yet to name a parameter."
       ]
     },
@@ -148,7 +148,7 @@
         "On the call"
       ],
       "text": [
-        "有人建议把反复纠正的内容存成技能。他理解成给自己编一本词典。后面能听到他再提词典，没确认保存或调用。",
+        "嘉宾建议把每次纠正 AI 的内容存成可复用的技能。xQc 说，这就像给自己编一本词典，让 AI 更懂他的意思。",
         "A guest suggests saving recurring corrections as skills. He calls it a personal dictionary. Later mentions do not establish that he saved or ran one."
       ]
     },
@@ -160,7 +160,7 @@
         "On the call"
       ],
       "text": [
-        "互相道谢、告别。此后的片段按长版剪辑顺序归为通话后。",
+        "xQc 和两位嘉宾道别。下面的片段按这条长视频里的顺序排列。",
         "The guests and host say goodbye. Later entries follow the order of this edit."
       ]
     },
@@ -172,7 +172,7 @@
         "After"
       ],
       "text": [
-        "他说自己会边玩边讲、录下过程，让 AI 一起处理。紧接着他抱怨车头快翘到危险角度时，游戏反倒不让它再翘了。",
+        "他打算录下试玩过程，边玩边说，最后让 AI 一起改。刚开起来，他就发现车头翘到快翻的时候，再也翘不上去了。",
         "He proposes recording a playthrough with live commentary. The car stops tipping just when the wheelie should feel risky."
       ]
     },
@@ -184,7 +184,7 @@
         "After"
       ],
       "text": [
-        "说完刹车和晃动，他停下来想了想，要求在游戏里加面板，让自己调悬挂和加速度。手感好不好，他想亲手试。",
+        "他先嫌刹车太猛、车身晃得不对，停下来想了想，又提了个要求。他想在游戏里自己调悬挂和加速度。",
         "After discussing braking and wobble, he pauses and asks for an in-game panel to tune suspension and acceleration himself."
       ]
     },
@@ -196,7 +196,7 @@
         "After"
       ],
       "text": [
-        "他想用滑杆切换五套画风，每套都能进去玩。这里要比较的是同一款游戏换了画风，玩起来有什么区别。",
+        "他想用一根滑杆切换五种画风。每换一种，他都想亲自玩一遍。",
         "He wants a slider to switch among five playable art styles so he can compare them in the same game."
       ]
     },
@@ -208,7 +208,7 @@
         "After"
       ],
       "text": [
-        "为了试旋风技能，他先问能否跑完整局去商店购买，接着要求面板能直接给技能、生成会主动进攻的敌人。连测试场景也能自己设了。",
+        "为了试一下旋风技能，他起初打算从头玩到商店，买到技能再试。说着说着，他又想让 AI 做个面板，点一下就能拿到技能，再叫出会主动进攻的敌人。",
         "To test Whirlwind, he first asks to play through to the shop. Then he asks for controls to grant abilities and spawn hostile enemies, putting the test setup in his hands."
       ]
     },
@@ -220,7 +220,7 @@
         "After"
       ],
       "text": [
-        "临近结束，他又把词典、咒语和不同 AI 的分工放在一起谈。这能证明他记住了这个比喻。",
+        "快结束时，他又聊起“词典”和“咒语”。这段能听出他记住了这个比喻，至于有没有把纠正记录存成技能，还缺少证据。",
         "Near the end, he brings up dictionaries and spells alongside specialist AI tools. The metaphor stuck."
       ]
     }
